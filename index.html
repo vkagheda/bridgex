@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BRIDGEX | BNI Colossus Conclave</title>
+    <meta name="description"
+        content="The definitive networking conclave for BNI Colossus. 14 March 2026, Ahmedabad. Join the elite network.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- CDNs -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+
+<body>
+
+    <!-- 3D Background -->
+    <div id="canvas-container"></div>
+
+    <!-- HEADER -->
+    <header class="fixed-header">
+        <div class="container header-content">
+            <a href="#" class="logo-text">
+                BNI <span class="accent-text">COLOSSUS</span>
+            </a>
+
+            <nav class="main-nav">
+                <a href="#vision" class="nav-link">Vision</a>
+                <a href="#agenda" class="nav-link">Agenda</a>
+                <a href="#speakers" class="nav-link">Speakers</a>
+                <a href="#register" class="nav-btn">Request Invite</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- 1. HERO -->
+        <section class="hero-section">
+            <div class="container hero-grid">
+                <div class="hero-text-col">
+                    <div class="pre-title">The Executive Conclave 2026</div>
+                    <h1 class="hero-heading">
+                        Accelerate <br>
+                        <span class="italic-accent">Your Influence</span>
+                    </h1>
+                    <p class="hero-lead">
+                        <strong>BRIDGEX</strong> is where the leaders of BNI Colossus converge.
+                        A single day to redefine your business trajectory across India's most strategic regions.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#register" class="btn-primary">Secure Your Seat</a>
+                        <div class="hero-meta-row">
+                            <span class="meta-pill"><ion-icon name="calendar-clear-outline"></ion-icon> 14 March
+                                2026</span>
+                            <span class="meta-pill"><ion-icon name="location-outline"></ion-icon> Ahmedabad,
+                                India</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Right column: 3D Globe -->
+                <div class="hero-visual-col"></div>
+            </div>
+        </section>
+
+        <!-- 2. THE VISION -->
+        <section id="vision" class="content-section white-bg">
+            <div class="container">
+                <div class="grid-2-col align-center">
+                    <div class="text-content">
+                        <span class="eyebrow">The Context</span>
+                        <h2 class="section-heading">Why <span class="italic-accent">Bridgex?</span></h2>
+                        <p class="body-text">
+                            In a hyper-connected economy, local success is just the starting point.
+                            <strong>BRIDGEX</strong> allows you to break geographical silos and tap into the collective
+                            power
+                            of the Colossus network.
+                        </p>
+                        <p class="body-text">
+                            We are curating an environment of high-trust, high-velocity networking.
+                            Expect identifying joint ventures, finding strategic partners, and unlocking
+                            markets you didn't know you could reach.
+                        </p>
+                    </div>
+                    <div class="stats-grid">
+                        <div class="stat-box">
+                            <span class="stat-num">500+</span>
+                            <span class="stat-label">Elite Owners</span>
+                        </div>
+                        <div class="stat-box">
+                            <span class="stat-num">20+</span>
+                            <span class="stat-label">Key Regions</span>
+                        </div>
+                        <div class="stat-box">
+                            <span class="stat-num">100%</span>
+                            <span class="stat-label">Decision Makers</span>
+                        </div>
+                        <div class="stat-box">
+                            <span class="stat-num">14</span>
+                            <span class="stat-label">Industry Sectors</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. AGENDA (Timeline) -->
+        <section id="agenda" class="content-section grey-bg">
+            <div class="container">
+                <div class="text-center mb-60">
+                    <span class="eyebrow">The Schedule</span>
+                    <h2 class="section-heading">Orchestrated for <span class="italic-accent">Impact</span></h2>
+                </div>
+
+                <div class="timeline-wrapper">
+                    <div class="timeline-row">
+                        <div class="time-col">09:00 AM</div>
+                        <div class="event-col">
+                            <h3>Registration & Networking Breakfast</h3>
+                            <p>Start the day by connecting with early arrivals over premium coffee.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-row">
+                        <div class="time-col">10:30 AM</div>
+                        <div class="event-col">
+                            <h3>Keynote: The Future of Commerce</h3>
+                            <p>Industry insights on scaling business in 2026 and beyond.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-row">
+                        <div class="time-col">12:00 PM</div>
+                        <div class="event-col">
+                            <h3>Structured Speed Networking</h3>
+                            <p>Algorithm-assisted matching to ensure you meet relevant partners.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-row">
+                        <div class="time-col">01:30 PM</div>
+                        <div class="event-col">
+                            <h3>Executive Lunch</h3>
+                            <p>Curated dining experience with sector-specific tables.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-row">
+                        <div class="time-col">03:00 PM</div>
+                        <div class="event-col">
+                            <h3>Panel Discussion: Cross-Region Synergy</h3>
+                            <p>Success stories and strategies from Colossus veterans.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-row">
+                        <div class="time-col">05:00 PM</div>
+                        <div class="event-col">
+                            <h3>Closing Ceremony & Gala</h3>
+                            <p>Informal networking and cocktails to cement new relationships.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. SPEAKERS -->
+        <section id="speakers" class="content-section white-bg">
+            <div class="container">
+                <div class="text-center mb-60">
+                    <span class="eyebrow">Thought Leadership</span>
+                    <h2 class="section-heading">Featured <span class="italic-accent">Voices</span></h2>
+                </div>
+
+                <div class="speakers-grid">
+                    <!-- Speaker 1 -->
+                    <div class="speaker-card">
+                        <div class="speaker-img-placeholder"></div>
+                        <div class="speaker-info">
+                            <h3>Rajesh Mehta</h3>
+                            <span class="speaker-title">National Director, BNI India</span>
+                            <p>Visionary leader driving the growth of systematic networking across the subcontinent.</p>
+                        </div>
+                    </div>
+                    <!-- Speaker 2 -->
+                    <div class="speaker-card">
+                        <div class="speaker-img-placeholder"></div>
+                        <div class="speaker-info">
+                            <h3>Dr. Anita Roy</h3>
+                            <span class="speaker-title">CEO, TechVantage</span>
+                            <p>Expert on digital transformation and scaling business operations globally.</p>
+                        </div>
+                    </div>
+                    <!-- Speaker 3 -->
+                    <div class="speaker-card">
+                        <div class="speaker-img-placeholder"></div>
+                        <div class="speaker-info">
+                            <h3>Vikram Singh</h3>
+                            <span class="speaker-title">Founder, GreenCorp</span>
+                            <p>Sustainability and innovation strategist for manufacturing industries.</p>
+                        </div>
+                    </div>
+                    <!-- Speaker 4 -->
+                    <div class="speaker-card">
+                        <div class="speaker-img-placeholder"></div>
+                        <div class="speaker-info">
+                            <h3>Priya Desai</h3>
+                            <span class="speaker-title">MD, FinServe Global</span>
+                            <p>Financial architect helping businesses structure for exponential scaling.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. REGISTRATION -->
+        <section id="register" class="register-section grey-bg">
+            <div class="container">
+                <div class="register-layout">
+                    <div class="register-info">
+                        <span class="eyebrow">RSVP</span>
+                        <h2 class="section-heading">Claim Your <span class="italic-accent">Spot</span></h2>
+                        <p class="body-text">
+                            Documentation is mandatory for verification. We maintain strict quality control
+                            to ensure the caliber of networking remains elite.
+                        </p>
+
+                        <div class="faq-mini">
+                            <details open>
+                                <summary>Who can attend?</summary>
+                                <p>Strictly for active BNI Colossus members with valid chapter standing.</p>
+                            </details>
+                            <details>
+                                <summary>What is the dress code?</summary>
+                                <p>Business Formal / Indian Formal.</p>
+                            </details>
+                            <details>
+                                <summary>Can I bring a guest?</summary>
+                                <p>Guests must be registered separately and approved by the committee.</p>
+                            </details>
+                        </div>
+                    </div>
+
+                    <div class="register-form-wrapper">
+                        <form id="registrationForm" class="clean-form">
+                            <div class="form-title-row">
+                                <h3>Delegate Application</h3>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Full Name</label>
+                                <input type="text" name="fullName" required placeholder="As per BNI records">
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Chapter Name</label>
+                                    <input type="text" name="chapter" required placeholder="E.g. Colossus Alpha">
+                                </div>
+                                <div class="form-group">
+                                    <label>City</label>
+                                    <input type="text" name="city" required placeholder="E.g. Ahmedabad">
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Email Address</label>
+                                <input type="email" name="email" required placeholder="contact@company.com">
+                            </div>
+
+                            <div class="form-group file-group">
+                                <label>Membership Verification (ID Card)</label>
+                                <div class="file-input-wrapper">
+                                    <input type="file" name="proof" id="proofUpload" required>
+                                    <span class="file-custom">Select File</span>
+                                </div>
+                                <div id="fileNameDisplay" class="file-name">No file selected</div>
+                            </div>
+
+                            <div class="form-check">
+                                <input type="checkbox" id="declaration" required>
+                                <label for="declaration">I declare that my BNI membership is currently active.</label>
+                            </div>
+
+                            <button type="submit" class="btn-submit">Submit Application</button>
+                        </form>
+
+                        <!-- Success -->
+                        <div id="successMessage" class="success-box hidden">
+                            <ion-icon name="checkmark-done-circle-outline"></ion-icon>
+                            <h3>Received</h3>
+                            <p>Your application is under review. You will receive a confirmation email shortly.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col brand-col">
+                    <div class="footer-logo">BNI <span class="accent-text">COLOSSUS</span></div>
+                    <p>Crossing Realities. Creating Futures.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Navigate</h4>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#vision">Vision</a></li>
+                        <li><a href="#agenda">Agenda</a></li>
+                        <li><a href="#speakers">Speakers</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Use</a></li>
+                        <li><a href="#">Code of Ethics</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col contact-col">
+                    <h4>Contact</h4>
+                    <p>events@bnicolossus.com</p>
+                    <p>+91 98765 43210</p>
+                    <div class="social-icons">
+                        <a href="#"><ion-icon name="logo-linkedin"></ion-icon></a>
+                        <a href="#"><ion-icon name="logo-instagram"></ion-icon></a>
+                        <a href="#"><ion-icon name="logo-twitter"></ion-icon></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="copyright">© 2026 BRIDGEX. All Rights Reserved.</div>
+                <a href="https://www.amenitytech.ai" target="_blank" class="amenity-link">Powered by Amenity
+                    Technologies</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
