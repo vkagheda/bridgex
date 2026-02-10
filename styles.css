@@ -486,6 +486,53 @@ details p {
     font-size: 14px;
 }
 
+/* Sidebar Extras */
+.registration-benefits {
+    margin-top: 40px;
+    background: #fff;
+    padding: 30px;
+    border: 1px solid #e0e0e0;
+    border-left: 3px solid var(--primary);
+}
+
+.sidebar-heading {
+    font-family: var(--font-heading);
+    font-size: 18px;
+    margin-bottom: 20px;
+    color: var(--text-dark);
+}
+
+.benefits-list li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+    font-size: 14px;
+    color: var(--text-copy);
+}
+
+.benefits-list li ion-icon {
+    font-size: 20px;
+    color: var(--primary);
+}
+
+.help-box {
+    margin-top: 40px;
+}
+
+.help-box p {
+    font-size: 14px;
+    color: var(--text-light);
+    margin-bottom: 8px;
+}
+
+.text-link {
+    color: var(--primary);
+    font-weight: 600;
+    font-size: 14px;
+    text-decoration: underline;
+}
+
 /* CLEAN FORM */
 .clean-form {
     background: white;
@@ -588,11 +635,72 @@ details p {
     color: var(--text-light);
 }
 
+/* Form Section Header */
+.form-section-header {
+    font-family: var(--font-heading);
+    font-size: 18px;
+    color: var(--primary);
+    border-bottom: 2px solid #eee;
+    padding-bottom: 8px;
+    margin-top: 32px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.form-group:first-of-type .form-section-header {
+    margin-top: 0;
+}
+
+/* Checkbox Groups */
+.checkbox-group {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.checkbox-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    color: var(--text-copy);
+    cursor: pointer;
+}
+
+.checkbox-item input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+    accent-color: var(--primary);
+}
+
+.confirmation-group {
+    background: #f9f9f9;
+    padding: 20px;
+    border: 1px solid #eee;
+}
+
 .form-check {
     display: flex;
     align-items: center;
     gap: 12px;
     margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.form-check label {
+    font-size: 14px;
+    color: var(--text-dark);
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.form-check input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: var(--primary);
+    cursor: pointer;
 }
 
 /* FOOTER */
@@ -604,7 +712,7 @@ details p {
 
 .footer-grid {
     display: grid;
-    grid-template-columns: 2fr 1fr 1fr 1.5fr;
+    grid-template-columns: 1fr 1fr;
     gap: 60px;
     margin-bottom: 80px;
 }
@@ -746,4 +854,8 @@ details p {
         padding-left: 0;
         padding-bottom: 20px;
     }
-}.hidden { display: none !important; }
+}
+
+.hidden {
+    display: none !important;
+}
